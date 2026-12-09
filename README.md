@@ -144,4 +144,4 @@ VST is a trademark of Steinberg Media Technologies GmbH, registered in Europe an
 
 ## 作者
 
-【要記入：名前】 / [GitHub](https://github.com/【要記入：ユーザー名】) / 【要記入：ポートフォリオやメールアドレス（任意）】
+Shunsuke Kita / [GitHub](https://github.com/kit-sh) 
