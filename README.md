@@ -139,6 +139,10 @@ VST is a trademark of Steinberg Media Technologies GmbH, registered in Europe an
 
 音量が大きくなることがあるので、初めて鳴らすときは出力（Master）を下げ、スピーカーやヘッドホンの音量を小さくしてから確認してください。
 
+## 生成AIの使用
+
+一部のシステム部分のコーディング、GUIの周りの作成にLLMを使用しています。
+
 ## 作者
 
 Shunsuke Kita / [GitHub](https://github.com/kit-sh) 
